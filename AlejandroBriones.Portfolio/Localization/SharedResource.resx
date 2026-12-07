@@ -169,19 +169,39 @@
   </data>
 
   <data name="Experience_CurrentDate" xml:space="preserve">
-    <value>2025 — Present</value>
+    <value>Nov 2026 — Present</value>
   </data>
 
   <data name="Experience_CurrentRole" xml:space="preserve">
-    <value>Full Stack .NET Developer</value>
+    <value>.NET Technical Lead</value>
   </data>
 
   <data name="Experience_CurrentDescription1" xml:space="preserve">
-    <value>Develop and maintain enterprise software for insurance and reinsurance operations, working across backend services, web applications, relational databases, reporting and system integrations.</value>
+    <value>Provide technical leadership for the Property &amp; Casualty (P&amp;C) systems team while remaining actively involved in the development, maintenance and evolution of enterprise software for insurance and reinsurance operations.</value>
   </data>
 
   <data name="Experience_CurrentDescription2" xml:space="preserve">
-    <value>My work includes designing and implementing business logic with C# and .NET Framework, developing and optimizing SQL Server solutions, integrating WCF/SOAP services, building reporting workflows and supporting applications across development, QA and IIS deployment environments.</value>
+    <value>Combine technical leadership with hands-on software engineering, contributing to technical analysis, solution design and implementation across application and database layers, with a focus on business logic, maintainability and transactional data integrity.</value>
+  </data>
+
+  <data name="Experience_PreviousDate" xml:space="preserve">
+    <value>Jun 2025 — Nov 2026</value>
+  </data>
+
+  <data name="Experience_PreviousRole" xml:space="preserve">
+    <value>Full Stack .NET Developer | Systems Specialist</value>
+  </data>
+
+  <data name="Experience_PreviousDescription1" xml:space="preserve">
+    <value>Developed and maintained enterprise software for insurance and reinsurance operations, working across backend services, web applications, relational databases, reporting and system integrations.</value>
+  </data>
+
+  <data name="Experience_PreviousDescription2" xml:space="preserve">
+    <value>Designed and implemented business logic with C# and .NET Framework, developed and optimized SQL Server solutions, integrated WCF/SOAP services, built reporting workflows and supported applications across development, QA and IIS deployment environments.</value>
+  </data>
+
+  <data name="Experience_TechnicalLeadership" xml:space="preserve">
+    <value>Technical Leadership</value>
   </data>
 
   <data name="Experience_DevelopTalentDate" xml:space="preserve">

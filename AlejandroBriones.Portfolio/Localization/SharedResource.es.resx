@@ -169,19 +169,39 @@
   </data>
 
     <data name="Experience_CurrentDate" xml:space="preserve">
-    <value>2025 — Actualidad</value>
+    <value>Nov 2026 — Actualidad</value>
   </data>
 
     <data name="Experience_CurrentRole" xml:space="preserve">
-    <value>Full Stack .NET Developer</value>
+    <value>.NET Technical Lead</value>
   </data>
 
     <data name="Experience_CurrentDescription1" xml:space="preserve">
-    <value>Desarrollo y mantengo software empresarial para operaciones de seguros y reaseguros, trabajando en servicios backend, aplicaciones web, bases de datos relacionales, reporting e integraciones de sistemas.</value>
+    <value>Ejerzo el liderazgo técnico del equipo de sistemas de seguros de daños, manteniendo una participación activa en el desarrollo, mantenimiento y evolución de software empresarial para operaciones de seguros y reaseguros.</value>
   </data>
 
     <data name="Experience_CurrentDescription2" xml:space="preserve">
-    <value>Mi trabajo incluye diseñar e implementar lógica de negocio con C# y .NET Framework, desarrollar y optimizar soluciones en SQL Server, integrar servicios WCF/SOAP, desarrollar flujos de generación de reportes y dar soporte a aplicaciones en entornos de desarrollo, QA y despliegue en IIS.</value>
+    <value>Combino el liderazgo técnico con el desarrollo de software, contribuyendo al análisis técnico, diseño e implementación de soluciones en las capas de aplicación y bases de datos, con enfoque en la lógica de negocio, la mantenibilidad y la integridad transaccional de los datos.</value>
+  </data>
+
+    <data name="Experience_PreviousDate" xml:space="preserve">
+    <value>Jun 2025 — Nov 2026</value>
+  </data>
+
+    <data name="Experience_PreviousRole" xml:space="preserve">
+    <value>Full Stack .NET Developer | Systems Specialist</value>
+  </data>
+
+    <data name="Experience_PreviousDescription1" xml:space="preserve">
+    <value>Desarrollé y mantuve software empresarial para operaciones de seguros y reaseguros, trabajando en servicios backend, aplicaciones web, bases de datos relacionales, reporting e integraciones de sistemas.</value>
+  </data>
+
+    <data name="Experience_PreviousDescription2" xml:space="preserve">
+    <value>Diseñé e implementé lógica de negocio con C# y .NET Framework, desarrollé y optimicé soluciones en SQL Server, integré servicios WCF/SOAP, desarrollé flujos de generación de reportes y di soporte a aplicaciones en entornos de desarrollo, QA y despliegue en IIS.</value>
+  </data>
+
+    <data name="Experience_TechnicalLeadership" xml:space="preserve">
+    <value>Liderazgo técnico</value>
   </data>
 
     <data name="Experience_DevelopTalentDate" xml:space="preserve">
