@@ -81,15 +81,15 @@
   </data>
 
   <data name="Hero_Role" xml:space="preserve">
-    <value>Software Engineer</value>
+    <value>Software Engineer &amp; Technical Lead</value>
   </data>
 
   <data name="Hero_Specialization" xml:space="preserve">
-    <value>Full Stack .NET Developer · Backend-Focused</value>
+    <value>.NET Specialist · Backend-Focused</value>
   </data>
 
   <data name="Hero_Description" xml:space="preserve">
-    <value>Software Engineer focused on building reliable and maintainable enterprise applications with C#, .NET and SQL Server. Experienced in backend development, database design, service integration and full-stack development for insurance and reinsurance systems.</value>
+    <value>Software engineer and technical lead specializing in the .NET ecosystem, with experience developing reliable and maintainable enterprise applications for the insurance and reinsurance sector. My technical focus spans backend development, business logic, database design, service integration and full-stack development using C#, ASP.NET and SQL Server.</value>
   </data>
 
   <data name="Hero_ContactMe" xml:space="preserve">

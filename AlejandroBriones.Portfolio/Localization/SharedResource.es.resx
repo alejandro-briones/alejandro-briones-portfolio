@@ -81,15 +81,15 @@
   </data>
 
   <data name="Hero_Role" xml:space="preserve">
-    <value>Ingeniero de Software</value>
+    <value>Ingeniero de Software y Líder Técnico</value>
   </data>
 
   <data name="Hero_Specialization" xml:space="preserve">
-    <value>Full Stack .NET Developer · Enfoque en backend</value>
+    <value>Especialista en .NET · Enfoque en backend</value>
   </data>
 
   <data name="Hero_Description" xml:space="preserve">
-    <value>Ingeniero de Software enfocado en el desarrollo de aplicaciones empresariales confiables y mantenibles con C#, .NET y SQL Server. Cuento con experiencia en desarrollo backend, diseño de bases de datos, integración de servicios y desarrollo full stack para sistemas de seguros y reaseguros.</value>
+    <value>Ingeniero de software y líder técnico especializado en el ecosistema .NET, con experiencia en el desarrollo de aplicaciones empresariales confiables y mantenibles para el sector de seguros y reaseguros. Mi enfoque técnico abarca el desarrollo backend, la lógica de negocio, el diseño de bases de datos, la integración de servicios y el desarrollo full stack con C#, ASP.NET y SQL Server.</value>
   </data>
 
   <data name="Hero_ContactMe" xml:space="preserve">
