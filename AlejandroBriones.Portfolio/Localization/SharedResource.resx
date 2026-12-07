@@ -149,11 +149,11 @@
   </data>
 
   <data name="About_Paragraph1" xml:space="preserve">
-    <value>I'm a Software Engineer and Full Stack .NET Developer with professional experience building and maintaining enterprise applications using C#, .NET, ASP.NET and SQL Server.</value>
+    <value>I'm a Software Engineer and Technical Lead specializing in the .NET ecosystem, with professional experience developing and maintaining enterprise applications using C#, .NET, ASP.NET and SQL Server. My technical focus is on backend development, complex business logic and data-intensive solutions.</value>
   </data>
 
   <data name="About_Paragraph2" xml:space="preserve">
-    <value>My current work focuses on insurance and reinsurance systems, where I contribute across backend services, database architecture, business logic, reporting, integrations and web applications.</value>
+    <value>I currently serve as Technical Lead for the Property &amp; Casualty (P&amp;C) systems team, combining technical leadership with hands-on software development in the insurance and reinsurance sector. My work spans backend services, database architecture, business logic, reporting, system integrations and web applications.</value>
   </data>
 
   <data name="About_Paragraph3" xml:space="preserve">

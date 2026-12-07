@@ -1,458 +1,458 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <root>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
 
-  <resheader name="version">
-    <value>2.0</value>
-  </resheader>
+    <resheader name="version">
+        <value>2.0</value>
+    </resheader>
 
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
-  </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+    </resheader>
 
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
-  </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+    </resheader>
 
-  <data name="Home_PageTitle" xml:space="preserve">
+    <data name="Home_PageTitle" xml:space="preserve">
     <value>Alejandro Briones | Ingeniero de Software y Full Stack .NET Developer</value>
   </data>
 
-  <data name="Navbar_HomeAriaLabel" xml:space="preserve">
+    <data name="Navbar_HomeAriaLabel" xml:space="preserve">
     <value>Ir al inicio</value>
   </data>
 
-  <data name="Navbar_About" xml:space="preserve">
+    <data name="Navbar_About" xml:space="preserve">
     <value>Sobre mí</value>
   </data>
 
-  <data name="Navbar_Experience" xml:space="preserve">
+    <data name="Navbar_Experience" xml:space="preserve">
     <value>Experiencia</value>
   </data>
 
-  <data name="Navbar_Projects" xml:space="preserve">
+    <data name="Navbar_Projects" xml:space="preserve">
     <value>Proyectos</value>
   </data>
 
-  <data name="Navbar_Technologies" xml:space="preserve">
+    <data name="Navbar_Technologies" xml:space="preserve">
     <value>Tecnologías</value>
   </data>
 
-  <data name="Navbar_Education" xml:space="preserve">
+    <data name="Navbar_Education" xml:space="preserve">
     <value>Educación</value>
   </data>
 
-  <data name="Navbar_Contact" xml:space="preserve">
+    <data name="Navbar_Contact" xml:space="preserve">
     <value>Contacto</value>
   </data>
 
-  <data name="Navbar_OpenMenuAriaLabel" xml:space="preserve">
+    <data name="Navbar_OpenMenuAriaLabel" xml:space="preserve">
     <value>Abrir menú de navegación</value>
   </data>
 
-  <data name="Navbar_CloseMenuAriaLabel" xml:space="preserve">
+    <data name="Navbar_CloseMenuAriaLabel" xml:space="preserve">
     <value>Cerrar menú de navegación</value>
   </data>
 
-  <data name="Theme_SwitchToLightMode" xml:space="preserve">
+    <data name="Theme_SwitchToLightMode" xml:space="preserve">
     <value>Cambiar a modo claro</value>
   </data>
 
-  <data name="Theme_SwitchToDarkMode" xml:space="preserve">
+    <data name="Theme_SwitchToDarkMode" xml:space="preserve">
     <value>Cambiar a modo oscuro</value>
   </data>
 
-  <data name="Language_SwitchToSpanish" xml:space="preserve">
+    <data name="Language_SwitchToSpanish" xml:space="preserve">
     <value>Cambiar a español</value>
   </data>
 
-  <data name="Language_SwitchToEnglish" xml:space="preserve">
+    <data name="Language_SwitchToEnglish" xml:space="preserve">
     <value>Cambiar a inglés</value>
   </data>
 
-  <data name="Hero_OpenToRemoteOpportunities" xml:space="preserve">
+    <data name="Hero_OpenToRemoteOpportunities" xml:space="preserve">
     <value>Abierto a oportunidades remotas</value>
   </data>
 
-  <data name="Hero_Greeting" xml:space="preserve">
+    <data name="Hero_Greeting" xml:space="preserve">
     <value>Hola, soy</value>
   </data>
 
-  <data name="Hero_Role" xml:space="preserve">
+    <data name="Hero_Role" xml:space="preserve">
     <value>Ingeniero de Software y Líder Técnico</value>
   </data>
 
-  <data name="Hero_Specialization" xml:space="preserve">
+    <data name="Hero_Specialization" xml:space="preserve">
     <value>Especialista en .NET · Enfoque en backend</value>
   </data>
 
-  <data name="Hero_Description" xml:space="preserve">
+    <data name="Hero_Description" xml:space="preserve">
     <value>Ingeniero de software y líder técnico especializado en el ecosistema .NET, con experiencia en el desarrollo de aplicaciones empresariales confiables y mantenibles para el sector de seguros y reaseguros. Mi enfoque técnico abarca el desarrollo backend, la lógica de negocio, el diseño de bases de datos, la integración de servicios y el desarrollo full stack con C#, ASP.NET y SQL Server.</value>
   </data>
 
-  <data name="Hero_ContactMe" xml:space="preserve">
+    <data name="Hero_ContactMe" xml:space="preserve">
     <value>Contáctame</value>
   </data>
 
-  <data name="Hero_ViewProjects" xml:space="preserve">
+    <data name="Hero_ViewProjects" xml:space="preserve">
     <value>Ver proyectos</value>
   </data>
 
-  <data name="Hero_LinkedInAriaLabel" xml:space="preserve">
+    <data name="Hero_LinkedInAriaLabel" xml:space="preserve">
     <value>Visitar mi perfil de LinkedIn</value>
   </data>
 
-  <data name="Hero_GitHubAriaLabel" xml:space="preserve">
+    <data name="Hero_GitHubAriaLabel" xml:space="preserve">
     <value>Visitar mi perfil de GitHub</value>
   </data>
 
-  <data name="Hero_DownloadCvAriaLabel" xml:space="preserve">
+    <data name="Hero_DownloadCvAriaLabel" xml:space="preserve">
     <value>Descargar CV</value>
   </data>
-  
-  <data name="Hero_CoreStackAriaLabel" xml:space="preserve">
+
+    <data name="Hero_CoreStackAriaLabel" xml:space="preserve">
     <value>Stack tecnológico principal</value>
   </data>
 
-  <data name="Hero_CoreStackTitle" xml:space="preserve">
+    <data name="Hero_CoreStackTitle" xml:space="preserve">
     <value>CORE STACK</value>
   </data>
 
-  <data name="Hero_StackLanguage" xml:space="preserve">
+    <data name="Hero_StackLanguage" xml:space="preserve">
     <value>Lenguaje</value>
   </data>
 
-  <data name="Hero_StackPlatform" xml:space="preserve">
+    <data name="Hero_StackPlatform" xml:space="preserve">
     <value>Plataforma</value>
   </data>
 
-  <data name="Hero_StackWeb" xml:space="preserve">
+    <data name="Hero_StackWeb" xml:space="preserve">
     <value>Web</value>
   </data>
 
-  <data name="Hero_StackData" xml:space="preserve">
+    <data name="Hero_StackData" xml:space="preserve">
     <value>Datos</value>
   </data>
 
-  <data name="Hero_StackFooter" xml:space="preserve">
+    <data name="Hero_StackFooter" xml:space="preserve">
     <value>Este portafolio está desarrollado con Blazor WebAssembly</value>
   </data>
 
-  <data name="About_Label" xml:space="preserve">
+    <data name="About_Label" xml:space="preserve">
     <value>SOBRE MÍ</value>
   </data>
 
-  <data name="About_Title" xml:space="preserve">
+    <data name="About_Title" xml:space="preserve">
     <value>Desarrollo de software empresarial en las áreas de backend, datos y web.</value>
   </data>
 
-  <data name="About_Paragraph1" xml:space="preserve">
-    <value>Soy Ingeniero de Software y Full Stack .NET Developer con experiencia profesional en el desarrollo y mantenimiento de aplicaciones empresariales con C#, .NET, ASP.NET y SQL Server.</value>
+    <data name="About_Paragraph1" xml:space="preserve">
+    <value>Soy ingeniero de software y líder técnico especializado en el ecosistema .NET, con experiencia profesional en el desarrollo y mantenimiento de aplicaciones empresariales con C#, .NET, ASP.NET y SQL Server. Mi enfoque técnico se centra en el desarrollo backend, la lógica de negocio compleja y las soluciones intensivas en datos.</value>
   </data>
 
-  <data name="About_Paragraph2" xml:space="preserve">
-    <value>Mi trabajo actual se centra en sistemas de seguros y reaseguros, donde contribuyo en áreas como servicios backend, arquitectura de bases de datos, lógica de negocio, reporting, integraciones y aplicaciones web.</value>
+    <data name="About_Paragraph2" xml:space="preserve">
+    <value>Actualmente me desempeño como líder técnico del equipo de sistemas de seguros de daños, combinando el liderazgo técnico con el desarrollo activo de software en el sector de seguros y reaseguros. Mi trabajo abarca servicios backend, arquitectura de bases de datos, lógica de negocio, generación de reportes, integraciones de sistemas y aplicaciones web.</value>
   </data>
 
-  <data name="About_Paragraph3" xml:space="preserve">
+    <data name="About_Paragraph3" xml:space="preserve">
     <value>Mi experiencia abarca ASP.NET Web Forms, servicios WCF/SOAP, SQL Server, T-SQL, SSRS/RDLC, IIS y JavaScript, junto con desarrollo moderno en .NET 10, Blazor WebAssembly y aplicaciones web basadas en componentes.</value>
   </data>
 
-  <data name="Experience_Label" xml:space="preserve">
+    <data name="Experience_Label" xml:space="preserve">
     <value>EXPERIENCIA</value>
   </data>
 
-  <data name="Experience_Title" xml:space="preserve">
+    <data name="Experience_Title" xml:space="preserve">
     <value>Experiencia profesional.</value>
   </data>
 
-  <data name="Experience_CurrentDate" xml:space="preserve">
+    <data name="Experience_CurrentDate" xml:space="preserve">
     <value>2025 — Actualidad</value>
   </data>
 
-  <data name="Experience_CurrentRole" xml:space="preserve">
+    <data name="Experience_CurrentRole" xml:space="preserve">
     <value>Full Stack .NET Developer</value>
   </data>
 
-  <data name="Experience_CurrentDescription1" xml:space="preserve">
+    <data name="Experience_CurrentDescription1" xml:space="preserve">
     <value>Desarrollo y mantengo software empresarial para operaciones de seguros y reaseguros, trabajando en servicios backend, aplicaciones web, bases de datos relacionales, reporting e integraciones de sistemas.</value>
   </data>
 
-  <data name="Experience_CurrentDescription2" xml:space="preserve">
+    <data name="Experience_CurrentDescription2" xml:space="preserve">
     <value>Mi trabajo incluye diseñar e implementar lógica de negocio con C# y .NET Framework, desarrollar y optimizar soluciones en SQL Server, integrar servicios WCF/SOAP, desarrollar flujos de generación de reportes y dar soporte a aplicaciones en entornos de desarrollo, QA y despliegue en IIS.</value>
   </data>
 
-  <data name="Experience_DevelopTalentDate" xml:space="preserve">
+    <data name="Experience_DevelopTalentDate" xml:space="preserve">
     <value>May 2024 — Oct 2024</value>
   </data>
 
-  <data name="Experience_DevelopTalentRole" xml:space="preserve">
+    <data name="Experience_DevelopTalentRole" xml:space="preserve">
     <value>Software Developer</value>
   </data>
 
-  <data name="Experience_DevelopTalentDescription1" xml:space="preserve">
+    <data name="Experience_DevelopTalentDescription1" xml:space="preserve">
     <value>Contribuí en actividades de desarrollo e implementación de software a lo largo de distintas etapas del ciclo de vida de desarrollo, incluyendo desarrollo de aplicaciones, debugging, testing, documentación técnica y mantenimiento de soluciones.</value>
   </data>
 
-  <data name="Experience_DevelopTalentDescription2" xml:space="preserve">
+    <data name="Experience_DevelopTalentDescription2" xml:space="preserve">
     <value>Esta experiencia fortaleció mis fundamentos en prácticas de ingeniería de software, resolución de problemas, desarrollo colaborativo y entrega de soluciones de software mantenibles.</value>
   </data>
 
-  <data name="Experience_SoftwareDevelopment" xml:space="preserve">
+    <data name="Experience_SoftwareDevelopment" xml:space="preserve">
     <value>Software Development</value>
   </data>
 
-  <data name="Experience_Debugging" xml:space="preserve">
+    <data name="Experience_Debugging" xml:space="preserve">
     <value>Debugging</value>
   </data>
 
-  <data name="Experience_Testing" xml:space="preserve">
+    <data name="Experience_Testing" xml:space="preserve">
     <value>Testing</value>
   </data>
 
-  <data name="Experience_TechnicalDocumentation" xml:space="preserve">
+    <data name="Experience_TechnicalDocumentation" xml:space="preserve">
     <value>Technical Documentation</value>
   </data>
 
-  <data name="Experience_QNodeDate" xml:space="preserve">
+    <data name="Experience_QNodeDate" xml:space="preserve">
     <value>Mar 2024 — Ago 2024</value>
   </data>
 
-  <data name="Experience_QNodeRole" xml:space="preserve">
+    <data name="Experience_QNodeRole" xml:space="preserve">
     <value>Software Developer Intern</value>
   </data>
 
-  <data name="Experience_QNodeDescription1" xml:space="preserve">
+    <data name="Experience_QNodeDescription1" xml:space="preserve">
     <value>Contribuí al diseño y desarrollo de una aplicación móvil para iOS con Flutter, participando en la arquitectura de la aplicación, modelado de datos, prototipado UI/UX, implementación y revisiones colaborativas de código.</value>
   </data>
 
-  <data name="Experience_QNodeDescription2" xml:space="preserve">
+    <data name="Experience_QNodeDescription2" xml:space="preserve">
     <value>Trabajé en un entorno de desarrollo remoto utilizando Git y flujos de trabajo basados en GitHub, mientras adquiría experiencia práctica al convertir requerimientos y prototipos en componentes funcionales de la aplicación.</value>
   </data>
 
-  <data name="Projects_Label" xml:space="preserve">
+    <data name="Projects_Label" xml:space="preserve">
     <value>PROYECTOS</value>
   </data>
 
-  <data name="Projects_Title" xml:space="preserve">
+    <data name="Projects_Title" xml:space="preserve">
     <value>Selección de trabajos y proyectos.</value>
   </data>
 
-  <data name="Projects_Professional" xml:space="preserve">
+    <data name="Projects_Professional" xml:space="preserve">
     <value>Profesional</value>
   </data>
 
-  <data name="Projects_Personal" xml:space="preserve">
+    <data name="Projects_Personal" xml:space="preserve">
     <value>Personal</value>
   </data>
 
-  <data name="Projects_BillingTitle" xml:space="preserve">
+    <data name="Projects_BillingTitle" xml:space="preserve">
     <value>Plataforma empresarial para procesos de facturación y emisión electrónica de facturas</value>
   </data>
 
-  <data name="Projects_BillingDescription1" xml:space="preserve">
+    <data name="Projects_BillingDescription1" xml:space="preserve">
     <value>Diseñé y desarrollé componentes centrales de una plataforma empresarial para procesos de facturación y emisión electrónica de facturas en operaciones de seguros, trabajando en arquitectura de bases de datos, servicios backend, flujos de la aplicación web, integración de sistemas y generación de documentos.</value>
   </data>
 
-  <data name="Projects_BillingDescription2" xml:space="preserve">
+    <data name="Projects_BillingDescription2" xml:space="preserve">
     <value>Implementé estructuras y lógica transaccional en SQL Server, componentes de aplicación con C#/.NET Framework y operaciones de servicios WCF/SOAP, integrando flujos para el procesamiento de CFDI 4.0, la generación y validación de XML fiscal, la gestión de UUID y códigos QR, la generación de reportes PDF y los despliegues en entornos de desarrollo y QA.</value>
   </data>
 
-  <data name="Projects_AccountStatementTitle" xml:space="preserve">
+    <data name="Projects_AccountStatementTitle" xml:space="preserve">
     <value>Plataforma de estados de cuenta y generación de reportes para reaseguro</value>
   </data>
 
-  <data name="Projects_AccountStatementDescription1" xml:space="preserve">
+    <data name="Projects_AccountStatementDescription1" xml:space="preserve">
     <value>Desarrollé una solución empresarial de estados de cuenta para operaciones de reaseguro, implementando reglas de negocio financieras complejas para la generación de estados de cuenta, saldos históricos, movimientos de pago, procesamiento periódico y cálculos financieros a nivel de cuenta.</value>
   </data>
 
-  <data name="Projects_AccountStatementDescription2" xml:space="preserve">
+    <data name="Projects_AccountStatementDescription2" xml:space="preserve">
     <value>Desarrollé funcionalidades en la aplicación ASP.NET Web Forms, la capa de servicios WCF/SOAP, Stored Procedures de SQL Server y componentes de generación de reportes, dando soporte a flujos de estados de cuenta previos y definitivos, reportes PDF y Excel, validación, persistencia y procesamiento en entornos de desarrollo y QA.</value>
   </data>
 
-  <data name="Projects_ReinsurancePolicyTitle" xml:space="preserve">
+    <data name="Projects_ReinsurancePolicyTitle" xml:space="preserve">
     <value>Procesamiento empresarial de pólizas y transacciones de reaseguro</value>
   </data>
 
-  <data name="Projects_ReinsurancePolicyDescription1" xml:space="preserve">
+    <data name="Projects_ReinsurancePolicyDescription1" xml:space="preserve">
     <value>Desarrollé y mantuve flujos empresariales para el procesamiento de pólizas de reaseguro y transacciones financieras, incluyendo captura, validación y autorización de pólizas, operaciones de pago e integración con módulos existentes de seguros y reaseguros.</value>
   </data>
 
-  <data name="Projects_ReinsurancePolicyDescription2" xml:space="preserve">
+    <data name="Projects_ReinsurancePolicyDescription2" xml:space="preserve">
     <value>Implementé y optimicé lógica transaccional en SQL Server y componentes de aplicación con .NET Framework para coordinar datos de pólizas y movimientos entre procesos interconectados, preservando la integridad de los datos y contribuyendo a la confiabilidad de las operaciones de negocio.</value>
   </data>
 
-  <data name="Projects_PortfolioTitle" xml:space="preserve">
+    <data name="Projects_PortfolioTitle" xml:space="preserve">
     <value>Portafolio personal de desarrollo</value>
   </data>
 
-  <data name="Projects_PortfolioDescription1" xml:space="preserve">
+    <data name="Projects_PortfolioDescription1" xml:space="preserve">
     <value>Diseñé y desarrollé este portafolio desde cero con Blazor WebAssembly y .NET 10, siguiendo una arquitectura basada en componentes Razor reutilizables, estilos responsive personalizados y comportamiento interactivo del lado del cliente.</value>
   </data>
 
-  <data name="Projects_PortfolioDescription2" xml:space="preserve">
+    <data name="Projects_PortfolioDescription2" xml:space="preserve">
     <value>Implementé navegación responsive, animaciones basadas en scroll, soporte de accesibilidad, metadatos para SEO y redes sociales, además de un flujo automatizado de CI/CD con GitHub Actions para el despliegue en GitHub Pages.</value>
   </data>
 
-  <data name="Projects_SourceCode" xml:space="preserve">
+    <data name="Projects_SourceCode" xml:space="preserve">
     <value>Código fuente</value>
   </data>
 
-  <data name="Technologies_Label" xml:space="preserve">
+    <data name="Technologies_Label" xml:space="preserve">
     <value>TECNOLOGÍAS</value>
   </data>
 
-  <data name="Technologies_Title" xml:space="preserve">
+    <data name="Technologies_Title" xml:space="preserve">
     <value>Tecnologías con las que trabajo.</value>
   </data>
 
-  <data name="Technologies_LanguagesWeb" xml:space="preserve">
+    <data name="Technologies_LanguagesWeb" xml:space="preserve">
     <value>Languages &amp; Web</value>
   </data>
 
-  <data name="Technologies_DotNetBackend" xml:space="preserve">
+    <data name="Technologies_DotNetBackend" xml:space="preserve">
     <value>.NET &amp; Backend</value>
   </data>
 
-  <data name="Technologies_DataReporting" xml:space="preserve">
+    <data name="Technologies_DataReporting" xml:space="preserve">
     <value>Data &amp; Reporting</value>
   </data>
 
-  <data name="Technologies_DevelopmentDeployment" xml:space="preserve">
+    <data name="Technologies_DevelopmentDeployment" xml:space="preserve">
     <value>Development &amp; Deployment</value>
   </data>
 
-  <data name="Technologies_RelationalDatabaseDesign" xml:space="preserve">
+    <data name="Technologies_RelationalDatabaseDesign" xml:space="preserve">
     <value>Relational Database Design</value>
   </data>
 
-  <data name="Technologies_StoredProcedures" xml:space="preserve">
+    <data name="Technologies_StoredProcedures" xml:space="preserve">
     <value>Stored Procedures</value>
   </data>
 
-  <data name="Education_Label" xml:space="preserve">
+    <data name="Education_Label" xml:space="preserve">
     <value>EDUCACIÓN</value>
   </data>
 
-  <data name="Education_Title" xml:space="preserve">
+    <data name="Education_Title" xml:space="preserve">
     <value>Formación académica y aprendizaje continuo.</value>
   </data>
 
-  <data name="Education_AcademicBackground" xml:space="preserve">
+    <data name="Education_AcademicBackground" xml:space="preserve">
     <value>Formación académica</value>
   </data>
 
-  <data name="Education_BachelorTitle" xml:space="preserve">
+    <data name="Education_BachelorTitle" xml:space="preserve">
     <value>Ingeniería en Desarrollo y Gestión de Software</value>
   </data>
 
-  <data name="Education_BachelorDescription1" xml:space="preserve">
+    <data name="Education_BachelorDescription1" xml:space="preserve">
     <value>Esta formación amplió la base técnica adquirida durante el programa de Desarrollo de Software Multiplataforma hacia el diseño y desarrollo de software a nivel de ingeniería, la ejecución de proyectos y la gestión de soluciones tecnológicas.</value>
   </data>
 
-  <data name="Education_BachelorDescription2" xml:space="preserve">
+    <data name="Education_BachelorDescription2" xml:space="preserve">
     <value>El programa da continuidad a la misma trayectoria académica, avanzando desde fundamentos prácticos de desarrollo de software hacia competencias más amplias en ingeniería de software y gestión.</value>
   </data>
 
-  <data name="Education_AssociateTitle" xml:space="preserve">
+    <data name="Education_AssociateTitle" xml:space="preserve">
     <value>Técnico Superior Universitario (TSU) — Desarrollo de Software Multiplataforma</value>
   </data>
 
-  <data name="Education_AssociateDescription1" xml:space="preserve">
+    <data name="Education_AssociateDescription1" xml:space="preserve">
     <value>Formación concluida como Técnico Superior Universitario (TSU), equivalente en nivel académico a un Associate's Degree, con una sólida base práctica en desarrollo de software y tecnologías para aplicaciones multiplataforma.</value>
   </data>
 
-  <data name="Education_AssociateDescription2" xml:space="preserve">
+    <data name="Education_AssociateDescription2" xml:space="preserve">
     <value>Este grado estableció la base técnica y el requisito académico para continuar con la Ingeniería en Desarrollo y Gestión de Software.</value>
   </data>
 
-  <data name="Education_ProfessionalLearning" xml:space="preserve">
+    <data name="Education_ProfessionalLearning" xml:space="preserve">
     <value>Desarrollo profesional</value>
   </data>
 
-  <data name="Education_FullStackCertificateTitle" xml:space="preserve">
+    <data name="Education_FullStackCertificateTitle" xml:space="preserve">
     <value>Microsoft Full-Stack Developer Professional Certificate</value>
   </data>
 
-  <data name="Education_InProgress" xml:space="preserve">
+    <data name="Education_InProgress" xml:space="preserve">
     <value>En curso</value>
   </data>
 
-  <data name="Education_FullStackCertificateDescription" xml:space="preserve">
+    <data name="Education_FullStackCertificateDescription" xml:space="preserve">
     <value>Formación profesional enfocada en desarrollo de software full stack con C#, .NET, ASP.NET Core, tecnologías web, bases de datos, seguridad y herramientas de desarrollo de Microsoft.</value>
   </data>
 
-  <data name="Education_AzureTitle" xml:space="preserve">
+    <data name="Education_AzureTitle" xml:space="preserve">
     <value>Preparación para certificación de Microsoft Azure</value>
   </data>
 
-  <data name="Education_AzureDescription" xml:space="preserve">
+    <data name="Education_AzureDescription" xml:space="preserve">
     <value>Desarrollo de conocimientos fundamentales y prácticos sobre Microsoft Azure como parte de mi plan de crecimiento profesional, orientado al desarrollo .NET en la nube y a la certificación de Microsoft Azure.</value>
   </data>
 
-  <data name="Contact_Label" xml:space="preserve">
+    <data name="Contact_Label" xml:space="preserve">
     <value>CONTACTO</value>
   </data>
 
-  <data name="Contact_Title" xml:space="preserve">
+    <data name="Contact_Title" xml:space="preserve">
     <value>Construyamos algo juntos.</value>
   </data>
 
-  <data name="Contact_Description" xml:space="preserve">
+    <data name="Contact_Description" xml:space="preserve">
     <value>Estoy abierto a conversar sobre oportunidades en ingeniería de software, posiciones de desarrollo .NET y proyectos que involucren desarrollo de aplicaciones backend o full stack.</value>
   </data>
 
-  <data name="Contact_DownloadCv" xml:space="preserve">
+    <data name="Contact_DownloadCv" xml:space="preserve">
     <value>Descargar CV</value>
   </data>
 
-  <data name="Contact_LinkedInAriaLabel" xml:space="preserve">
+    <data name="Contact_LinkedInAriaLabel" xml:space="preserve">
     <value>Visitar mi perfil de LinkedIn</value>
   </data>
 
-  <data name="Contact_LinkedInValue" xml:space="preserve">
+    <data name="Contact_LinkedInValue" xml:space="preserve">
     <value>Conecta conmigo</value>
   </data>
 
-  <data name="Contact_GmailAriaLabel" xml:space="preserve">
+    <data name="Contact_GmailAriaLabel" xml:space="preserve">
     <value>Enviarme un correo mediante Gmail</value>
   </data>
 
-  <data name="Contact_GitHubAriaLabel" xml:space="preserve">
+    <data name="Contact_GitHubAriaLabel" xml:space="preserve">
     <value>Visitar mi perfil de GitHub</value>
   </data>
 
-  <data name="Contact_GitHubValue" xml:space="preserve">
+    <data name="Contact_GitHubValue" xml:space="preserve">
     <value>Explora mis repositorios</value>
   </data>
 
-  <data name="Footer_Role" xml:space="preserve">
+    <data name="Footer_Role" xml:space="preserve">
     <value>Ingeniero de Software · Full Stack .NET Developer</value>
   </data>
 
-  <data name="Footer_BackToTop" xml:space="preserve">
+    <data name="Footer_BackToTop" xml:space="preserve">
     <value>Volver arriba</value>
   </data>
 
-  <data name="Footer_BuiltWith" xml:space="preserve">
+    <data name="Footer_BuiltWith" xml:space="preserve">
     <value>Desarrollado con Blazor WebAssembly y .NET 10</value>
   </data>
 
-  <data name="NotFound_PageTitle" xml:space="preserve">
+    <data name="NotFound_PageTitle" xml:space="preserve">
     <value>Página no encontrada</value>
   </data>
 
-  <data name="NotFound_Title" xml:space="preserve">
+    <data name="NotFound_Title" xml:space="preserve">
     <value>Página no encontrada</value>
   </data>
 
-  <data name="NotFound_Description" xml:space="preserve">
+    <data name="NotFound_Description" xml:space="preserve">
     <value>Lo sentimos, el contenido que estás buscando no existe.</value>
   </data>
 
-  <data name="NotFound_BackHome" xml:space="preserve">
+    <data name="NotFound_BackHome" xml:space="preserve">
     <value>Volver al inicio</value>
-  </data>  
+  </data>
 </root>
