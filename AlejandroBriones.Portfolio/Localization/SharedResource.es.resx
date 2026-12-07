@@ -17,7 +17,7 @@
     </resheader>
 
     <data name="Home_PageTitle" xml:space="preserve">
-    <value>Alejandro Briones | Ingeniero de Software y Full Stack .NET Developer</value>
+    <value>Alejandro Briones | Ingeniero de Software, Líder Técnico y Full Stack .NET Developer</value>
   </data>
 
     <data name="Navbar_HomeAriaLabel" xml:space="preserve">
@@ -81,15 +81,19 @@
   </data>
 
     <data name="Hero_Role" xml:space="preserve">
-    <value>Ingeniero de Software y Líder Técnico</value>
+    <value>Ingeniero de Software</value>
+  </data>
+
+    <data name="Hero_TechnicalLead" xml:space="preserve">
+    <value>Líder Técnico</value>
   </data>
 
     <data name="Hero_Specialization" xml:space="preserve">
-    <value>Especialista en .NET · Enfoque en backend</value>
+    <value>Especialista en .NET · Full Stack</value>
   </data>
 
     <data name="Hero_Description" xml:space="preserve">
-    <value>Ingeniero de software y líder técnico especializado en el ecosistema .NET, con experiencia en el desarrollo de aplicaciones empresariales confiables y mantenibles para el sector de seguros y reaseguros. Mi enfoque técnico abarca el desarrollo backend, la lógica de negocio, el diseño de bases de datos, la integración de servicios y el desarrollo full stack con C#, ASP.NET y SQL Server.</value>
+    <value>Ingeniero de software y líder técnico especializado en desarrollo full stack con .NET para el sector de seguros y reaseguros. Desarrollo y mantengo aplicaciones empresariales confiables con C#, ASP.NET y SQL Server, con experiencia en interfaces web, lógica de negocio, integración de servicios y desarrollo de bases de datos.</value>
   </data>
 
     <data name="Hero_ContactMe" xml:space="preserve">
@@ -145,15 +149,15 @@
   </data>
 
     <data name="About_Title" xml:space="preserve">
-    <value>Desarrollo de software empresarial en las áreas de backend, datos y web.</value>
+    <value>Desarrollo de software empresarial full stack con .NET.</value>
   </data>
 
     <data name="About_Paragraph1" xml:space="preserve">
-    <value>Soy ingeniero de software y líder técnico especializado en el ecosistema .NET, con experiencia profesional en el desarrollo y mantenimiento de aplicaciones empresariales con C#, .NET, ASP.NET y SQL Server. Mi enfoque técnico se centra en el desarrollo backend, la lógica de negocio compleja y las soluciones intensivas en datos.</value>
+    <value>Soy ingeniero de software y líder técnico especializado en desarrollo full stack con .NET, con experiencia profesional en el desarrollo y mantenimiento de aplicaciones empresariales con C#, .NET, ASP.NET y SQL Server. Mi trabajo abarca las capas de presentación, aplicación, servicios y bases de datos, con énfasis en la mantenibilidad y la lógica de negocio compleja.</value>
   </data>
 
     <data name="About_Paragraph2" xml:space="preserve">
-    <value>Actualmente me desempeño como líder técnico del equipo de sistemas de seguros de daños, combinando el liderazgo técnico con el desarrollo activo de software en el sector de seguros y reaseguros. Mi trabajo abarca servicios backend, arquitectura de bases de datos, lógica de negocio, generación de reportes, integraciones de sistemas y aplicaciones web.</value>
+    <value>Actualmente me desempeño como líder técnico del equipo de sistemas de seguros de daños, combinando el liderazgo técnico con el desarrollo full stack en el sector de seguros y reaseguros. Mi trabajo incluye aplicaciones web, servicios backend, diseño de bases de datos, lógica de negocio, generación de reportes e integraciones de sistemas.</value>
   </data>
 
     <data name="About_Paragraph3" xml:space="preserve">
@@ -177,15 +181,15 @@
   </data>
 
     <data name="Experience_CurrentDescription1" xml:space="preserve">
-    <value>Ejerzo el liderazgo técnico del equipo de sistemas de seguros de daños, manteniendo una participación activa en el desarrollo, mantenimiento y evolución de software empresarial para operaciones de seguros y reaseguros.</value>
+    <value>Ejerzo el liderazgo técnico del equipo de sistemas de seguros de daños, manteniendo una participación activa en el desarrollo full stack con .NET, así como en el mantenimiento y evolución de software empresarial para operaciones de seguros y reaseguros.</value>
   </data>
 
     <data name="Experience_CurrentDescription2" xml:space="preserve">
-    <value>Combino el liderazgo técnico con el desarrollo de software, contribuyendo al análisis técnico, diseño e implementación de soluciones en las capas de aplicación y bases de datos, con enfoque en la lógica de negocio, la mantenibilidad y la integridad transaccional de los datos.</value>
+    <value>Combino el liderazgo técnico con el desarrollo de software, contribuyendo al análisis técnico, diseño e implementación de soluciones en las capas de presentación, aplicación, servicios y bases de datos, con enfoque en la lógica de negocio, la mantenibilidad y la integridad transaccional de los datos.</value>
   </data>
 
     <data name="Experience_PreviousDate" xml:space="preserve">
-    <value>Jun 2025 — Nov 2026</value>
+    <value>Jun 2025 — Actualidad</value>
   </data>
 
     <data name="Experience_PreviousRole" xml:space="preserve">
@@ -193,11 +197,11 @@
   </data>
 
     <data name="Experience_PreviousDescription1" xml:space="preserve">
-    <value>Desarrollé y mantuve software empresarial para operaciones de seguros y reaseguros, trabajando en servicios backend, aplicaciones web, bases de datos relacionales, reporting e integraciones de sistemas.</value>
+    <value>Desarrollo y mantengo software empresarial full stack para operaciones de seguros y reaseguros, trabajando en aplicaciones web, servicios backend, bases de datos relacionales, generación de reportes e integraciones de sistemas.</value>
   </data>
 
     <data name="Experience_PreviousDescription2" xml:space="preserve">
-    <value>Diseñé e implementé lógica de negocio con C# y .NET Framework, desarrollé y optimicé soluciones en SQL Server, integré servicios WCF/SOAP, desarrollé flujos de generación de reportes y di soporte a aplicaciones en entornos de desarrollo, QA y despliegue en IIS.</value>
+    <value>Diseño e implemento lógica de negocio con C# y .NET Framework, desarrollo y optimizo soluciones en SQL Server, integro servicios WCF/SOAP, desarrollo flujos de generación de reportes y doy soporte a aplicaciones en entornos de desarrollo, QA y despliegue en IIS.</value>
   </data>
 
     <data name="Experience_TechnicalLeadership" xml:space="preserve">
@@ -421,7 +425,7 @@
   </data>
 
     <data name="Contact_Description" xml:space="preserve">
-    <value>Estoy abierto a conversar sobre oportunidades en ingeniería de software, posiciones de desarrollo .NET y proyectos que involucren desarrollo de aplicaciones backend o full stack.</value>
+    <value>Estoy abierto a oportunidades remotas en ingeniería de software, desarrollo full stack con .NET y liderazgo técnico.</value>
   </data>
 
     <data name="Contact_DownloadCv" xml:space="preserve">
@@ -449,7 +453,7 @@
   </data>
 
     <data name="Footer_Role" xml:space="preserve">
-    <value>Ingeniero de Software · Full Stack .NET Developer</value>
+    <value>Ingeniero de Software · Líder Técnico · Full Stack .NET Developer</value>
   </data>
 
     <data name="Footer_BackToTop" xml:space="preserve">

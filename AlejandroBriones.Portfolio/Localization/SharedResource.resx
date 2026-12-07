@@ -17,7 +17,7 @@
   </resheader>
 
   <data name="Home_PageTitle" xml:space="preserve">
-    <value>Alejandro Briones | Software Engineer &amp; Full Stack .NET Developer</value>
+    <value>Alejandro Briones | Software Engineer, Technical Lead &amp; Full Stack .NET Developer</value>
   </data>
 
   <data name="Navbar_HomeAriaLabel" xml:space="preserve">
@@ -81,15 +81,19 @@
   </data>
 
   <data name="Hero_Role" xml:space="preserve">
-    <value>Software Engineer &amp; Technical Lead</value>
+    <value>Software Engineer</value>
+  </data>
+
+  <data name="Hero_TechnicalLead" xml:space="preserve">
+    <value>Technical Lead</value>
   </data>
 
   <data name="Hero_Specialization" xml:space="preserve">
-    <value>.NET Specialist · Backend-Focused</value>
+    <value>.NET Specialist · Full Stack</value>
   </data>
 
   <data name="Hero_Description" xml:space="preserve">
-    <value>Software engineer and technical lead specializing in the .NET ecosystem, with experience developing reliable and maintainable enterprise applications for the insurance and reinsurance sector. My technical focus spans backend development, business logic, database design, service integration and full-stack development using C#, ASP.NET and SQL Server.</value>
+    <value>Software engineer and technical lead specializing in full-stack .NET development for the insurance and reinsurance sector. I build and maintain reliable enterprise applications using C#, ASP.NET and SQL Server, with experience across web interfaces, business logic, service integration and database development.</value>
   </data>
 
   <data name="Hero_ContactMe" xml:space="preserve">
@@ -145,15 +149,15 @@
   </data>
 
   <data name="About_Title" xml:space="preserve">
-    <value>Building enterprise software across backend, data and web.</value>
+    <value>Building enterprise software with full-stack .NET development.</value>
   </data>
 
   <data name="About_Paragraph1" xml:space="preserve">
-    <value>I'm a Software Engineer and Technical Lead specializing in the .NET ecosystem, with professional experience developing and maintaining enterprise applications using C#, .NET, ASP.NET and SQL Server. My technical focus is on backend development, complex business logic and data-intensive solutions.</value>
+    <value>I'm a Software Engineer and Technical Lead specializing in full-stack .NET development, with professional experience building and maintaining enterprise applications using C#, .NET, ASP.NET and SQL Server. My work spans presentation, application, service and database layers, with an emphasis on maintainability and complex business logic.</value>
   </data>
 
   <data name="About_Paragraph2" xml:space="preserve">
-    <value>I currently serve as Technical Lead for the Property &amp; Casualty (P&amp;C) systems team, combining technical leadership with hands-on software development in the insurance and reinsurance sector. My work spans backend services, database architecture, business logic, reporting, system integrations and web applications.</value>
+    <value>I currently serve as Technical Lead for the Property &amp; Casualty (P&amp;C) systems team, combining technical leadership with hands-on full-stack development in the insurance and reinsurance sector. My work includes web applications, backend services, database design, business logic, reporting and system integrations.</value>
   </data>
 
   <data name="About_Paragraph3" xml:space="preserve">
@@ -177,15 +181,15 @@
   </data>
 
   <data name="Experience_CurrentDescription1" xml:space="preserve">
-    <value>Provide technical leadership for the Property &amp; Casualty (P&amp;C) systems team while remaining actively involved in the development, maintenance and evolution of enterprise software for insurance and reinsurance operations.</value>
+    <value>Provide technical leadership for the Property &amp; Casualty (P&amp;C) systems team while remaining actively involved in full-stack .NET development and the maintenance and evolution of enterprise software for insurance and reinsurance operations.</value>
   </data>
 
   <data name="Experience_CurrentDescription2" xml:space="preserve">
-    <value>Combine technical leadership with hands-on software engineering, contributing to technical analysis, solution design and implementation across application and database layers, with a focus on business logic, maintainability and transactional data integrity.</value>
+    <value>Combine technical leadership with hands-on software engineering, contributing to technical analysis, solution design and implementation across presentation, application, service and database layers, with a focus on business logic, maintainability and transactional data integrity.</value>
   </data>
 
   <data name="Experience_PreviousDate" xml:space="preserve">
-    <value>Jun 2025 — Nov 2026</value>
+    <value>Jun 2025 — Present</value>
   </data>
 
   <data name="Experience_PreviousRole" xml:space="preserve">
@@ -193,11 +197,11 @@
   </data>
 
   <data name="Experience_PreviousDescription1" xml:space="preserve">
-    <value>Developed and maintained enterprise software for insurance and reinsurance operations, working across backend services, web applications, relational databases, reporting and system integrations.</value>
+    <value>Develop and maintain full-stack enterprise software for insurance and reinsurance operations, working across web applications, backend services, relational databases, reporting and system integrations.</value>
   </data>
 
   <data name="Experience_PreviousDescription2" xml:space="preserve">
-    <value>Designed and implemented business logic with C# and .NET Framework, developed and optimized SQL Server solutions, integrated WCF/SOAP services, built reporting workflows and supported applications across development, QA and IIS deployment environments.</value>
+    <value>Design and implement business logic with C# and .NET Framework, develop and optimize SQL Server solutions, integrate WCF/SOAP services, build reporting workflows and support applications across development, QA and IIS deployment environments.</value>
   </data>
 
   <data name="Experience_TechnicalLeadership" xml:space="preserve">
@@ -421,7 +425,7 @@
   </data>
 
   <data name="Contact_Description" xml:space="preserve">
-    <value>I'm open to discussing software engineering opportunities, .NET development roles and projects involving backend or full-stack application development.</value>
+    <value>I'm open to remote software engineering opportunities, full-stack .NET development roles and technical leadership opportunities.</value>
   </data>
 
   <data name="Contact_DownloadCv" xml:space="preserve">
@@ -449,7 +453,7 @@
   </data>
 
   <data name="Footer_Role" xml:space="preserve">
-    <value>Software Engineer · Full Stack .NET Developer</value>
+    <value>Software Engineer · Technical Lead · Full Stack .NET Developer</value>
   </data>
 
   <data name="Footer_BackToTop" xml:space="preserve">
