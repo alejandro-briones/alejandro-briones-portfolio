@@ -1,6 +1,6 @@
 # Alejandro Briones — Developer Portfolio
 
-Personal developer portfolio built with **Blazor WebAssembly and .NET 10**, designed to present my professional experience, selected software projects, technical stack and background as a **Software Engineer and Full Stack .NET Developer**.
+Personal developer portfolio built with **Blazor WebAssembly and .NET 10**, designed to present my professional experience, selected software projects, technical stack and background as a **Software Engineer, Technical Lead and Full Stack .NET Developer**.
 
 ## Live Portfolio
 
@@ -10,6 +10,8 @@ Personal developer portfolio built with **Blazor WebAssembly and .NET 10**, desi
 
 This portfolio was designed and developed from scratch as a lightweight, responsive single-page application within the .NET ecosystem.
 
+It showcases my professional experience in full-stack .NET development, technical leadership, enterprise applications and software engineering.
+
 The project focuses on:
 
 - Clean and maintainable component-based architecture
@@ -18,9 +20,11 @@ The project focuses on:
 - English and Spanish localization
 - Persistent Dark and Light themes
 - Persistent language preferences
+- Consistent crimson red visual identity
 - Subtle UI animations and interactive navigation
 - Localized CV downloads
 - SEO and social sharing metadata
+- Search engine crawling and discovery support
 - SPA routing support on GitHub Pages
 - Static deployment using GitHub Pages
 - Automated CI/CD with GitHub Actions
@@ -68,16 +72,21 @@ AlejandroBriones.Portfolio/
 │   └── ThemeService.cs
 ├── wwwroot/
 │   ├── css/
+│   │   └── app.css
 │   ├── documents/
 │   │   ├── Alejandro-Briones-CV-EN.pdf
 │   │   └── Alejandro-Briones-CV-ES.pdf
 │   ├── images/
+│   │   ├── favicon-ab.png
+│   │   └── social-preview.png
 │   ├── js/
 │   │   ├── animations.js
 │   │   ├── culture.js
 │   │   └── theme.js
 │   ├── 404.html
-│   └── index.html
+│   ├── index.html
+│   ├── robots.txt
+│   └── sitemap.xml
 ├── App.razor
 ├── Program.cs
 └── AlejandroBriones.Portfolio.csproj
@@ -105,14 +114,26 @@ Reusable layout components also provide navigation, theme preferences, language 
 - Smooth anchor navigation
 - Mobile navigation menu
 - Dedicated interface preference controls
+- Consistent professional branding across portfolio sections
+
+### Professional Profile
+
+- Professional identity as a Software Engineer, Technical Lead and Full Stack .NET Developer
+- Professional career progression and technical leadership experience
+- Full-stack enterprise software development experience
+- Selected professional and personal software projects
+- Technical stack focused on the .NET ecosystem
+- Academic background, certifications and professional learning
 
 ### Theme Support
 
 - Dark and Light themes
 - Dark theme as the default
+- Crimson red accent palette adapted to both themes
 - Persistent theme preference using browser storage
 - Dynamic browser theme color
 - Theme-aware interface components and visual effects
+- Centralized semantic CSS custom properties
 
 ### Localization
 
@@ -127,6 +148,8 @@ Reusable layout components also provide navigation, theme preferences, language 
 ### CV Downloads
 
 - Separate English and Spanish CV versions
+- Updated professional experience and technical leadership profile
+- Full-stack .NET professional specialization
 - Automatic CV selection based on the active language
 - Correct localized file name when downloading
 - CV download available from both the Hero and Contact sections
@@ -156,10 +179,12 @@ Reusable layout components also provide navigation, theme preferences, language 
 - Canonical URL
 - Open Graph metadata
 - Twitter Card metadata
-- Social preview image support
+- Custom social preview image
 - Localized client-side metadata
 - Dynamic page titles
-- Custom favicon
+- Custom branded favicon
+- Search engine crawling directives through `robots.txt`
+- XML sitemap for search engine discovery
 
 ### Routing
 
@@ -198,6 +223,8 @@ JavaScript initialization in `culture.js` also synchronizes the static applicati
 - Loading interface
 - Error interface
 
+The static metadata defined in `index.html` provides the default English content, while client-side localization updates the metadata according to the selected language.
+
 ## Theme Architecture
 
 Theme preferences are managed through `ThemeService` and `theme.js`.
@@ -209,9 +236,64 @@ dark
 light
 ```
 
-Theme-dependent colors are defined through semantic CSS custom properties, allowing components to consume the same design tokens regardless of the active theme.
+Theme-dependent colors are defined through semantic CSS custom properties in `wwwroot/css/app.css`, allowing components to consume the same design tokens regardless of the active theme.
+
+The visual identity uses a restrained crimson red accent palette combined with neutral backgrounds, surfaces and typography.
+
+### Color Palette
+
+| Design Token | Dark Theme | Light Theme |
+| --- | --- | --- |
+| Background | `#0D1117` | `#F6F8FA` |
+| Surface | `#161B22` | `#FFFFFF` |
+| Primary Text | `#F0F6FC` | `#1F2328` |
+| Secondary Text | `#8B949E` | `#59636E` |
+| Accent | `#E96068` | `#AD2834` |
+| Accent Hover | `#F0787D` | `#92212C` |
+| Border | `#30363D` | `#D0D7DE` |
+
+The accent color is consistently applied across:
+
+- Primary buttons
+- Navigation states
+- Section labels
+- Interactive elements
+- Availability indicators
+- Decorative background patterns
+- Loading and error interfaces
+- Theme-aware visual effects
 
 The selected theme is persisted in browser storage and applied before the main stylesheet loads to minimize visible theme switching during startup.
+
+## SEO Architecture
+
+The portfolio includes static and localized client-side metadata to support search engine discovery and social sharing.
+
+SEO-related resources are located under:
+
+```text
+wwwroot/
+├── images/
+│   └── social-preview.png
+├── index.html
+├── robots.txt
+└── sitemap.xml
+```
+
+The canonical URL is:
+
+```text
+https://alejandrobriones.dev/
+```
+
+The `robots.txt` file allows public crawling and provides the sitemap location.
+
+The `sitemap.xml` file identifies the canonical portfolio URL. Individual portfolio sections are excluded because they are anchor-based sections within a single-page application rather than independent pages.
+
+Public SEO resources:
+
+- [robots.txt](https://alejandrobriones.dev/robots.txt)
+- [sitemap.xml](https://alejandrobriones.dev/sitemap.xml)
 
 ## Running Locally
 
@@ -259,7 +341,11 @@ Publish the application with:
 dotnet publish ./AlejandroBriones.Portfolio/AlejandroBriones.Portfolio.csproj -c Release
 ```
 
-The static Blazor WebAssembly application is generated under the project's Release publish directory.
+The static Blazor WebAssembly application is generated under:
+
+```text
+AlejandroBriones.Portfolio/bin/Release/net10.0/publish/wwwroot/
+```
 
 ## Deployment
 
