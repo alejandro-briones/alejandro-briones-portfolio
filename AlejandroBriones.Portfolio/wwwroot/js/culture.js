@@ -9,10 +9,10 @@
     const translations = {
         en: {
             pageTitle:
-                "Alejandro Briones | Software Engineer & Full Stack .NET Developer",
+                "Alejandro Briones | Software Engineer, Technical Lead & Full Stack .NET Developer",
 
             metaDescription:
-                "Software Engineer and Full Stack .NET Developer focused on backend development, enterprise applications, C#, .NET and SQL Server.",
+                "Software Engineer and Technical Lead specializing in full-stack .NET development and enterprise applications using C#, ASP.NET and SQL Server.",
 
             socialSiteName:
                 "Alejandro Briones Portfolio",
@@ -24,7 +24,7 @@
                 "Loading Alejandro Briones portfolio",
 
             loadingRole:
-                "SOFTWARE ENGINEER · FULL STACK .NET DEVELOPER",
+                "SOFTWARE ENGINEER · TECHNICAL LEAD · FULL STACK .NET DEVELOPER",
 
             loadingTitle:
                 "Loading portfolio",
@@ -53,10 +53,10 @@
 
         es: {
             pageTitle:
-                "Alejandro Briones | Ingeniero de Software y Full Stack .NET Developer",
+                "Alejandro Briones | Ingeniero de Software, Líder Técnico y Full Stack .NET Developer",
 
             metaDescription:
-                "Ingeniero de Software y Full Stack .NET Developer con enfoque en desarrollo backend, aplicaciones empresariales, C#, .NET y SQL Server.",
+                "Ingeniero de software y líder técnico especializado en desarrollo full stack con .NET y aplicaciones empresariales utilizando C#, ASP.NET y SQL Server.",
 
             socialSiteName:
                 "Portafolio de Alejandro Briones",
@@ -68,7 +68,7 @@
                 "Cargando el portafolio de Alejandro Briones",
 
             loadingRole:
-                "INGENIERO DE SOFTWARE · FULL STACK .NET DEVELOPER",
+                "INGENIERO DE SOFTWARE · LÍDER TÉCNICO · FULL STACK .NET DEVELOPER",
 
             loadingTitle:
                 "Cargando portafolio",
